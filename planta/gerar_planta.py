@@ -15,7 +15,7 @@ m=1.2
 a(f'<rect x="{X(-m)}" y="{Y(-m)}" width="{p(9+2*m)}" height="{p(7+2*m)}" fill="none" stroke="#999" stroke-dasharray="8 6"/>')
 a(f'<text x="{X(4.5)}" y="{Y(-m)-8}" font-size="15" font-weight="bold" text-anchor="middle">LADO BÍBLIA</text>')
 a(f'<text x="{X(4.5)}" y="{Y(7+m)+22}" font-size="16" font-weight="bold" text-anchor="middle">FRENTE PARA A RUA</text>')
-a(f'<text transform="translate({X(-m)-12},{Y(3.5)}) rotate(-90)" font-size="15" font-weight="bold" text-anchor="middle">LADO ZUPO</text>')
+a(f'<text transform="translate({X(-m)-12},{Y(3.5)}) rotate(-90)" font-size="15" font-weight="bold" text-anchor="middle">LADO GRUPO</text>')
 a(f'<text transform="translate({X(9+m)+12},{Y(3.5)}) rotate(90)" font-size="15" font-weight="bold" text-anchor="middle">LADO SISTEMA</text>')
 # pisos
 def floor(x,y,w,h,c): a(f'<rect x="{X(x)}" y="{Y(y)}" width="{p(w)}" height="{p(h)}" fill="{c}"/>')
@@ -61,7 +61,7 @@ window(7.3,0,8.6,0,W_EXT)    # cozinha
 window(3.9,0,4.6,0,W_EXT)    # banheiro (basculante)
 window(7.3,7,8.6,7,W_EXT)    # sala
 window(2.4,7,3.6,7,W_EXT)    # quarto 2
-window(0,1.4,0,2.6,W_EXT)    # quarto 1 (lado Zupo)
+window(0,1.4,0,2.6,W_EXT)    # quarto 1 (lado Grupo)
 # textos dos cômodos
 def label(x,y,n,area,dim):
     fs=14 if n=="BANHEIRO" else 17
@@ -96,7 +96,7 @@ def dimv(y1,y2,x,txt,off):
 dimh(0,3.5,0,"3,50",-30); dimh(3.5,5,0,"1,50",-30); dimh(5,9,0,"4,00",-30)
 # frente: 5,00 + 4,00 ; total 9,00
 dimh(0,5,7,"5,00",30); dimh(5,9,7,"4,00",30); dimh(0,9,7,"9,00",55)
-# lado zupo: 4,00 + 3,00
+# lado grupo: 4,00 + 3,00
 dimv(0,4,0,"4,00",-30); dimv(4,7,0,"3,00",-30)
 # lado sistema: 7,00
 dimv(0,7,9,"7,00",42)
