@@ -13,7 +13,7 @@ a(f'<text x="{X(4.5)}" y="62" font-size="13" text-anchor="middle" fill="#444">Á
 # limites laterais (tracejado) e nomes dos lados
 m=1.2
 a(f'<rect x="{X(-m)}" y="{Y(-m)}" width="{p(9+2*m)}" height="{p(7+2*m)}" fill="none" stroke="#999" stroke-dasharray="8 6"/>')
-a(f'<text x="{X(4.5)}" y="{Y(-m)-8}" font-size="15" font-weight="bold" text-anchor="middle">LADO BÍBLIA</text>')
+a(f'<text x="{X(4.5)}" y="{Y(-m)-8}" font-size="15" font-weight="bold" text-anchor="middle">LADO BIBIA</text>')
 a(f'<text x="{X(4.5)}" y="{Y(7+m)+22}" font-size="16" font-weight="bold" text-anchor="middle">FRENTE PARA A RUA</text>')
 a(f'<text transform="translate({X(-m)-12},{Y(3.5)}) rotate(-90)" font-size="15" font-weight="bold" text-anchor="middle">LADO GRUPO</text>')
 a(f'<text transform="translate({X(9+m)+12},{Y(3.5)}) rotate(90)" font-size="15" font-weight="bold" text-anchor="middle">LADO SISTEMA</text>')
@@ -51,7 +51,7 @@ def window(x1,y1,x2,y2,t):
         else:     a(f'<line x1="{X(x1)+k}" y1="{Y(y1)}" x2="{X(x2)+k}" y2="{Y(y2)}" stroke="#1f6fb2" stroke-width="1.6"/>')
 # portas
 door(6.0,7,5.1,7,6.0,6.1,W_EXT)        # entrada social (frente), na sala
-door(5.9,0,5.1,0,5.9,0.8,W_EXT)        # porta dos fundos, na cozinha (lado bíblia)
+door(5.9,0,5.1,0,5.9,0.8,W_EXT)        # porta dos fundos, na cozinha (lado Bibia)
 door(5,4.1,5,4.9,5.8,4.1,W_INT)        # quarto 2 -> sala
 door(3.5,3.9,3.5,3.15,4.25,3.9,W_INT)  # quarto 1 -> circulação
 door(4.9,3,4.2,3,4.9,2.3,W_INT)        # banheiro -> circulação
@@ -92,7 +92,7 @@ def dimv(y1,y2,x,txt,off):
         a(f'<line x1="{xx-5}" y1="{Y(y)+5}" x2="{xx+5}" y2="{Y(y)-5}" stroke="#000" stroke-width="1.6"/>')
     my=(Y(y1)+Y(y2))/2
     a(f'<text transform="translate({xx-6},{my}) rotate(-90)" font-size="13" text-anchor="middle">{txt}</text>')
-# lado bíblia (fundos): 3,50 + 1,50 + 4,00
+# lado Bibia (fundos): 3,50 + 1,50 + 4,00
 dimh(0,3.5,0,"3,50",-30); dimh(3.5,5,0,"1,50",-30); dimh(5,9,0,"4,00",-30)
 # frente: 5,00 + 4,00 ; total 9,00
 dimh(0,5,7,"5,00",30); dimh(5,9,7,"4,00",30); dimh(0,9,7,"9,00",55)
